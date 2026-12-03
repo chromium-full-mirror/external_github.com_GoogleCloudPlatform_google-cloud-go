@@ -1439,7 +1439,7 @@ libraries:
           import_path: trace/apiv1
           no_metadata: true
   - name: translate
-    version: 1.20.1
+    version: 1.20.2
     apis:
       - path: google/cloud/translate/v3
         go:
